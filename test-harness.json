@@ -1,0 +1,8 @@
+{
+  "name": "Nose Gear Harness",
+  "wires": [
+    { "id": "W1", "gauge": 20, "lengthInches": 36, "from": "J1", "to": "J2" },
+    { "id": "W2", "gauge": 20, "lengthInches": 48, "from": "J3", "to": "J4" },
+    { "id": "W3", "gauge": 22, "lengthInches": 12, "from": "J2", "to": "J5" }
+  ]
+}
